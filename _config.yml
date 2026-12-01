@@ -25,11 +25,10 @@ title:                 Dr. Caleb Choban
 # A short description (~150 chars) of the page used for the meta description tag.
 # Can use markdown, but no more than one paragraph (enforced by `>`)
 description:           >
-  Personal website of Caleb Choban - Postdoctoral Fellow in Astronomy at IU Bloomington.
-  Personal website of Caleb Choban - Postdoctoral Fellow in Astronomy at IU Bloomington.
+  Personal website of Dr. Caleb Choban - Research Computing Facilitator at the National Institute for Computational Sciences at UTK.
 
 # A shorter description for the sidebar.
-tagline:               Computational Astrophysicist <br> Interstellar Dust Nerd <br> IU Bloomington
+tagline:               Research Computing Facilitator <br> Computational Astrophysicist <br> NICS @ UTK
 
 # A list of keywords for your blog
 keywords:              []
@@ -43,9 +42,9 @@ logo:                  /assets/img/portrait.jpg
 author:
   # Used by `jekyll-feed`:
   name:                Dr. Caleb Choban
-  email:               cchoban@iu.edu
+  email:               cchoban@utk.edu
   # # Used by `jekyll-seo-tag`:
-  twitter:             cchoban
+  # twitter:             cchoban
 
 # Add links to the sidebar.
 menu:
@@ -71,7 +70,7 @@ legal:
   #   url:               /CHANGELOG/
 
 # This text will appear in a `<small>` tag in the footer of every page.
-copyright:             © 2025 Caleb Choban. All rights reserved.
+copyright:             © 2026 Caleb Choban. All rights reserved.
 
 # Format of the permalinks
 permalink:             /:categories/:title/
